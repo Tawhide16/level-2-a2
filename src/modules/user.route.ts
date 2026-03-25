@@ -12,3 +12,5 @@ router.post('/',async(req: Request, res: Response) =>
 })
 
 export default router;
+
+//this is routed to the main file index.ts and then to the app.ts where it is used as a middleware
